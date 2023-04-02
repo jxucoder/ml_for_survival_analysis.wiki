@@ -1,0 +1,1 @@
+risk set: the collection of individuals who have survived at least to time $t_(f)$.
